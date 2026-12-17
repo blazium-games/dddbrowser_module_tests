@@ -139,7 +139,7 @@ func test_build_scene_dictionary_and_validate() -> void:
 	assert_eq(scene.get("id", ""), "autowork_level")
 	assert_eq(scene.get("author", ""), "Blazium")
 	assert_eq(scene.get("rating", ""), "MODERATE")
-	assert_eq(scene.get("gameType", ""), "fps")
+	assert_eq(scene.get("gameType", ""), "FPS")
 	assert_has(scene, "movementBounds", "export_movement_bounds should emit movementBounds")
 	assert_almost_eq(float(scene["movementBounds"]["min"]["x"]), -25.0, 0.001)
 	assert_almost_eq(float(scene["movementBounds"]["max"]["y"]), 30.0, 0.001)
